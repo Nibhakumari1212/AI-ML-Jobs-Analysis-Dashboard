@@ -32,7 +32,7 @@ The objective of this project is to understand the AI & ML job market through in
 ![Overview](overview.png)
 
 ## Location Insights
-![Location Insights](location-insights.png)
+![Location Insights](%20Location%20Insights%20.png)
 
 ## Company and Role Insights
 ![Company and Role Insights](company-role-insights.png)
