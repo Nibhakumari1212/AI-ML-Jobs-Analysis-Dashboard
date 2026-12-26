@@ -27,13 +27,13 @@ The objective of this project is to understand the AI & ML job market through in
 ![Overview](Overview.png)
 
 ### Location Insights
-![Location Insights](LocationInsights.png)
+![Location Insights](Location Insights.png)
 
 ### Company And Role Insights 
-![Company And Role Insights ](CompanyAndRoleInsights.png)
+![Company And Role Insights ](Company And Role Insights.png)
 
 ### Skill and Hiring Insights
-![Skill And Hiring Insights ](SkillAndHiringInsights.png)
+![Skill And Hiring Insights ](Skill And Hiring Insights.png)
 
 ### Dashboard Analysis
 ![Analysis](Screenshot4.png)
